@@ -1,0 +1,42 @@
+{
+  "expo": {
+    "name": "Uncle Rami's Properties",
+    "slug": "uncle-ramis-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "cover",
+      "backgroundColor": "#1B4F72"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.unclerami.rentals"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#1B4F72"
+      },
+      "package": "com.unclerami.rentals",
+      "permissions": [
+        "SEND_SMS",
+        "READ_SMS"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "deedcf61-3b90-4877-9aef-9c01f5923dab"
+      }
+    },
+    "owner": "giftdenzels-organization"
+  }
+}
